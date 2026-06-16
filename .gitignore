@@ -43,5 +43,3 @@ pnpm-debug.log*
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 
-# Semantic release
-CHANGELOG.md
