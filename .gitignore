@@ -1,0 +1,47 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build outputs
+dist
+build
+.output
+.svelte-kit
+.vercel
+.netlify
+.wrangler
+
+# Turbo
+.turbo
+
+# ReScript build artifacts
+packages/core/src/**/*.res.js
+packages/core/.merlin
+packages/core/lib
+packages/core/.bsb.lock
+
+# Rust build artifacts
+packages/engine/target
+
+# Environment
+.env
+.env.*
+!.env.example
+!.env.test
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Semantic release
+CHANGELOG.md
